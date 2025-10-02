@@ -1,0 +1,60 @@
+html,body {
+    height: 100%
+}
+
+body {
+    background-color:  #efdef7;
+}
+
+.app {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.header {
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    gap: 10px;
+    width: 1512px;
+    height: 53px;
+    background: #FFFFFF;
+    border-bottom: 1px solid rgb(202, 202, 202);
+    margin: 0 auto;
+}
+
+.header__heading {
+    width: 50%;
+    height: 100%;
+
+    font-family: 'jsMath-cmti10' , serif;
+    font-style: italic;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 33px;
+    color: rgb(187, 112, 216);
+    flex: none;
+    order: 0;
+    flex-grow: 0;
+}
+
+.logout-form{
+    width: 50%;
+    height: 100%;
+}
+.logout__button{
+    background: none;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    color: rgb(187, 112, 216);
+    display: inline-block;
+    text-decoration: underline;
+    border: 1px solid  rgb(202, 202, 202);
+    padding: 5px 10px;
+    border-radius: 8px;
+    margin-left: 500px;
+}
